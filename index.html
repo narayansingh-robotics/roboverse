@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://narayansingh-robotics.github.io/roboverse/assets/aarogya.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="ROBOVERSE — 6 Robots India Needs | Narayan Singh">
-<meta name="twitter:description" content="Six robot concepts for India, designed by Narayan Singh, Robotics &amp; AI @ Thapar.">
+<meta name="twitter:description" content="Six robot concepts for India: AAROGYA, KRISHI, RAKSHAK, SAATHI, BHANDAR and CAMPUS-X. Blueprints, mini-build guides, and a vote for the next prototype.">
 <meta name="twitter:image" content="https://narayansingh-robotics.github.io/roboverse/assets/aarogya.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='14' width='52' height='40' rx='14' fill='%230f766e'/%3E%3Ccircle cx='24' cy='34' r='5' fill='%23fff'/%3E%3Ccircle cx='40' cy='34' r='5' fill='%23fff'/%3E%3Cpath d='M24 46q8 6 16 0' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M32 14V6' stroke='%230f766e' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='5' r='4' fill='%23d97706'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -164,16 +164,16 @@ form.problem .hint{font-size:.88rem;line-height:1.5;color:#52665f;margin:0}
 form.problem button{min-height:54px;border:none;border-radius:999px;background:#10201d;color:#fff;font-weight:800;font-size:1rem}
 form.problem button:hover{background:#0f766e}
 #problemStatus{font-size:.92rem;line-height:1.5;margin:0}
-.creator{background:#10201d;color:#eef6f3;border-radius:32px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
-.creator h2{color:#fff}
-.creator p{line-height:1.65;color:#c8d8d2;font-size:1.05rem}
-.creator .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.creator .links a{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;background:#fff;color:#10201d}
-.creator .links a.alt2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
-.creator .facts{display:grid;gap:12px}
-.creator .facts div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 18px}
-.creator .facts b{display:block;font-size:1.05rem}
-.creator .facts span{color:#b9cdc6;font-size:.92rem;line-height:1.45}
+.about-panel{background:#10201d;color:#eef6f3;border-radius:32px;padding:clamp(28px,5vw,56px);display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.about-panel h2{color:#fff}
+.about-panel p{line-height:1.65;color:#c8d8d2;font-size:1.05rem}
+.about-panel .links{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.about-panel .links a{display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:12px 22px;border-radius:999px;font-weight:800;text-decoration:none;background:#fff;color:#10201d}
+.about-panel .links a.alt2{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.55)}
+.about-panel .facts{display:grid;gap:12px}
+.about-panel .facts div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 18px}
+.about-panel .facts b{display:block;font-size:1.05rem}
+.about-panel .facts span{color:#b9cdc6;font-size:.92rem;line-height:1.45}
 footer{padding:34px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;color:#52665f;font-size:.94rem;line-height:1.6}
 footer b{color:#10201d}
 .reveal{transform:translateY(18px);transition:transform .7s cubic-bezier(.22,1,.36,1)}
@@ -204,7 +204,7 @@ footer b{color:#10201d}
   .visual{width:min(400px,92%);order:-1;margin-top:56px}
   .giant{top:64px;font-size:clamp(3.4rem,17vw,7rem)}
   .grid.compare,.grid.vote{grid-template-columns:repeat(2,1fr)}
-  .split,.creator{grid-template-columns:1fr}
+  .split,.about-panel{grid-template-columns:1fr}
   .features{grid-template-columns:1fr 1fr 1fr}
 }
 @media (max-width:640px){
@@ -248,7 +248,7 @@ footer b{color:#10201d}
     </a>
     <nav class="topnav" aria-label="Sections">
       <a href="#compare">Compare</a><a href="#learn">Learn</a><a href="#vote">Vote</a>
-      <a href="#problem">Submit a problem</a><a href="#creator">Creator</a>
+      <a href="#problem">Submit a problem</a><a href="#about">About</a>
     </nav>
   </div>
 
@@ -315,11 +315,11 @@ footer b{color:#10201d}
 
       <div class="reveal" style="margin-top:64px">
         <p class="kicker">Under the hood</p>
-        <h2>The technology stack</h2>
-        <p class="lede">The tools Narayan builds with today — and the ones ROBOVERSE is designed around.</p>
+        <h2>The technology behind ROBOVERSE</h2>
+        <p class="lede">The technology these six concepts are designed around — from microcontroller brains and sensors to navigation, computer vision and voice.</p>
         <div class="stack" aria-label="Technology stack">
           <span>ESP32</span><span>Arduino</span><span>Embedded C/C++</span><span>Python</span>
-          <span>IoT</span><span>Computer Vision</span><span>ROS 2 <em>(learning)</em></span>
+          <span>IoT</span><span>Computer Vision</span><span>ROS 2</span>
           <span>Sensors &amp; Actuators</span><span>RFID</span>
         </div>
       </div>
@@ -331,7 +331,7 @@ footer b{color:#10201d}
       <div class="reveal">
         <p class="kicker">You decide</p>
         <h2>Vote for the next prototype</h2>
-        <p class="lede">Which robot should Narayan build first? Voting opens a prefilled GitHub issue in the ROBOVERSE repository — just press “Submit new issue” there to cast your vote. Every vote is public, so the count is always honest.</p>
+        <p class="lede">Which robot should be prototyped first? Voting opens a prefilled GitHub issue in the ROBOVERSE repository — just press “Submit new issue” there to cast your vote. Every vote is public, so the count is always honest.</p>
       </div>
       <div class="grid vote" id="voteGrid"></div>
     </div>
@@ -342,7 +342,7 @@ footer b{color:#10201d}
       <div class="reveal">
         <p class="kicker">Real problems first</p>
         <h2>Submit a problem</h2>
-        <p class="lede">Are you a nurse, farmer, hostel student, warehouse worker, or caring for an elderly parent? Tell Narayan about a daily problem a robot could genuinely help with. The best submissions shape the next ROBOVERSE concept.</p>
+        <p class="lede">Are you a nurse, farmer, hostel student, warehouse worker, or caring for an elderly parent? Tell ROBOVERSE about a daily problem a robot could genuinely help with. The best submissions shape the next ROBOVERSE concept.</p>
         <p class="lede">Submitting opens GitHub with your problem prefilled as an issue — review it there and press “Submit new issue” to confirm. Nothing is sent until you confirm on GitHub.</p>
       </div>
       <form class="problem reveal" id="problemForm">
@@ -374,24 +374,25 @@ footer b{color:#10201d}
     </div>
   </section>
 
-  <section class="block" id="creator">
+  <section class="block" id="about">
     <div class="wrap">
-      <div class="creator reveal">
+      <div class="about-panel reveal">
         <div>
-          <p class="kicker" style="color:#7dd3c8">About the creator</p>
-          <h2>Narayan Singh</h2>
-          <p>B.Tech student in Robotics &amp; AI at Thapar Institute of Engineering and Technology, Patiala. Narayan builds embedded and IoT systems — AccessX (ESP32 RFID door access), a hand-gesture controlled robo car, Smart Room Guardian — and is developing SmritiLens, smart glasses to support people with Alzheimer's.</p>
-          <p>ROBOVERSE is his design notebook for the robots India needs next: honest concepts, student-buildable mini versions, and a public vote on what to prototype first.</p>
+          <p class="kicker" style="color:#7dd3c8">About ROBOVERSE</p>
+          <h2>Six robots. Real Indian problems.</h2>
+          <p>ROBOVERSE is a design notebook for the robots India needs next. Each concept starts from a daily problem — nurses running hospital corridors, farmers guessing at water and disease, rescuers entering danger blind, elders living alone, warehouse workers carrying the load, students crossing sprawling campuses — and asks what a robot could genuinely do about it.</p>
+          <p>These are honest concepts, not finished products: every robot comes with a Sense → Think → Act blueprint, design-target specs, and a student-buildable mini version using parts available in India. A public vote decides which one gets prototyped first, and submitted problems shape the next concept.</p>
+          <p style="font-weight:700;color:#eef6f3">ROBOVERSE by Narayan Singh</p>
           <div class="links">
-            <a href="https://www.linkedin.com/in/narayansingh-robotics" target="_blank" rel="noopener">LinkedIn ↗</a>
-            <a class="alt2" href="https://github.com/narayansingh-robotics" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://github.com/narayansingh-robotics/roboverse" target="_blank" rel="noopener">GitHub repository ↗</a>
+            <a class="alt2" href="#vote">Vote for the next prototype</a>
           </div>
         </div>
         <div class="facts">
-          <div><b>Robotics &amp; AI @ Thapar</b><span>B.Tech, Thapar Institute of Engineering and Technology, Patiala</span></div>
-          <div><b>Builds with ESP32 &amp; IoT</b><span>AccessX, Hand Gesture Robo Car, Smart Room Guardian, FocusTracker Pro</span></div>
-          <div><b>Now developing SmritiLens</b><span>Smart glasses for Alzheimer's support — SAATHI is its home companion</span></div>
-          <div><b>Open to IoT / Robotics internships</b><span>Reach out on LinkedIn or GitHub</span></div>
+          <div><b>Six robot concepts</b><span>AAROGYA, KRISHI, RAKSHAK, SAATHI, BHANDAR and CAMPUS-X — each with its own world, blueprint and specs</span></div>
+          <div><b>Built around real problems</b><span>Hospitals, farms, disaster zones, homes, warehouses and campuses across India</span></div>
+          <div><b>Student-buildable minis</b><span>Every concept shrinks to a desk-sized build with components, steps and INR cost estimates</span></div>
+          <div><b>Decided in public</b><span>Votes and submitted problems are open GitHub issues — the next prototype is chosen in the open</span></div>
         </div>
       </div>
     </div>
@@ -430,7 +431,7 @@ footer b{color:#10201d}
     <ol id="modalSteps"></ol>
     <h3>Who it helps</h3>
     <p id="modalHelps"></p>
-    <p class="status-note"><b>Honest status:</b> <span id="modalStatus"></span> This is a concept design by Narayan Singh — the specs on this page are design targets, not a finished product. The mini-build guide below the hero is the student-sized first step.</p>
+    <p class="status-note"><b>Honest status:</b> <span id="modalStatus"></span> This is a ROBOVERSE concept design — the specs on this page are design targets, not a finished product. The mini-build guide below the hero is the student-sized first step.</p>
     <div class="cta-row">
       <a class="btn btn-solid" id="modalVote" href="#vote" target="_blank" rel="noopener">Vote for this robot</a>
       <a class="btn btn-ghost" href="#learn" id="modalLearn">See the mini-build</a>
@@ -442,9 +443,9 @@ footer b{color:#10201d}
 var REPO_ISSUES = "https://github.com/narayansingh-robotics/roboverse/issues/new";
 function voteUrl(robot){
   var title = "Vote: " + robot.name + " as next prototype";
-  var body = "I vote for **" + robot.name + "** (" + robot.role + ") to be Narayan's next ROBOVERSE prototype.\n\n" +
+  var body = "I vote for **" + robot.name + "** (" + robot.role + ") to be the next ROBOVERSE prototype.\n\n" +
     robot.mission + "\n\n" +
-    "Why this one (optional — tell Narayan who it would help):\n\n" +
+    "Why this one (optional — who would it help?):\n\n" +
     "---\nCast from https://narayansingh-robotics.github.io/roboverse/";
   return REPO_ISSUES + "?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body) + "&labels=vote";
 }
@@ -568,8 +569,8 @@ var ROBOTS = [
   mini:{title:"Mini SAATHI — medicine reminder buddy",difficulty:"Beginner",cost:"₹1,500–₹2,800 est.",
     components:["ESP32","RTC module DS3231","DFPlayer Mini + speaker","OLED face display","Big push button","PIR motion sensor"],
     steps:["Record reminder voice notes in your own voice; save to SD card.","Set medicine times with the RTC clock.","At the right time, play the reminder and show a smiling face.","Button press = 'medicine taken', logged with time.","Add PIR: no movement all morning → buzzer + phone alert."]},
-  compare:{environment:"Homes",sensors:"mmWave, IMU, voice",status:"Concept · closest to SmritiLens"},
-  note:"SAATHI is the home companion to Narayan's SmritiLens smart-glasses project for elderly and Alzheimer's support — glasses for the person, SAATHI for the home."
+  compare:{environment:"Homes",sensors:"mmWave, IMU, voice",status:"Concept · home-ready design"},
+  note:"SAATHI is designed for elders who live alone: gentle medicine reminders, quiet fall sensing without cameras, instant caregiver alerts, and family one tap away — support at home without taking away independence."
 },
 {
   id:"bhandar", name:"BHANDAR", meaning:"भंडार — the storehouse", role:"The Warehouse Worker",
@@ -625,12 +626,12 @@ var ROBOTS = [
     think:"The app queues orders and routes; the bot replans around blocked paths and reports live location.",
     act:"It drives to your hostel, pings your phone, and unlocks only for your card or OTP.",
     steps:["Student orders food, a book or a parcel pickup in the app.","Canteen or library loads and locks the box.","CAMPUS-X drives the campus route, tracked live.","Tap your campus RFID card — box opens, delivery done."],
-    helps:"Hostel students, canteens, libraries and campus shops — starting with one campus, like Thapar."},
+    helps:"Hostel students, canteens, libraries and campus shops — starting with a single campus pilot."},
   mini:{title:"Mini CAMPUS-X — RFID delivery rover",difficulty:"Beginner+",cost:"₹2,500–₹4,200 est.",
     components:["ESP32","RC522 RFID reader + cards","Servo or solenoid lock","2WD/4WD chassis + driver","Ultrasonic sensor","Small lockable box"],
     steps:["Mount a lockable box on the rover; servo acts as the latch.","Program: only your RFID card UID unlocks the box.","Drive by phone between two 'hostels' (rooms/desks).","Ultrasonic auto-stop so it never bumps anyone.","Demo: deliver a chocolate; only the receiver can open it."]},
-  compare:{environment:"College campuses",sensors:"GPS, ultrasonic, RFID",status:"Concept · AccessX DNA"},
-  note:"CAMPUS-X carries the RFID DNA of Narayan's AccessX door-access project — the same card-tap idea, now on wheels."
+  compare:{environment:"College campuses",sensors:"GPS, ultrasonic, RFID",status:"Concept · campus pilot ready"},
+  note:"CAMPUS-X keeps every delivery secure: the parcel box stays locked on the move and opens only for the receiver's campus card or OTP."
 }
 ];
 </script>
